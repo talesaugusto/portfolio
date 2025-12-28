@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+header {
+    padding: 30px 20px;
+    position: relative;
+}
+
+header > img {
+    width: 40%;
+    min-width: 190px;
+    border-radius: 1000px;
+    margin-bottom: 10px;
+    margin-top: 60px;
+}
+
+header > h1 {
+    font-size: 30px;
+    color: #011526;
+    font-family: "Cinzel", serif;
+    font-weight: 500;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #B8860B;
+}
+
+header > p {
+    font-size: 15px;
+    color: #011526;
+    font-family: "Cinzel", serif;
+    font-weight: 100;
+    margin-bottom: 30px;
+}
+
+.contato {
+    background-color: #012340;
+    width: 100%;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.384);
+}
+
+.contato > h2 {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Cinzel", serif;
+    margin-bottom: 20px;
+}
+
+.contato > p {
+    color: white;
+    font-size: 20px;
+    line-height: 1.8;
+    font-weight: 200;
+}
+
+button {
+    width: 40%;
+    height: 60px;
+    background-color: #011526;
+    color: white;
+    font-size: 18px;
+    border-radius: 10px;
+    border-style: none;
+    margin: 10px 0;
+    border-left: 3px solid #B8860B;
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.089);
+    margin-top: 100px;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: #B8860B;
+    color: #011526;
+    border-left: 3px solid #011526;
+}
+
+footer {
+    color: #011526;
+    font-size: 15px;
+    font-weight: 500;
+    margin-top: 60px;
+    margin-bottom: 10px;
+    font-family: "Cinzel", serif;
+}
